@@ -1,0 +1,1 @@
+"""Takım ömrü tahmin paketi."""
